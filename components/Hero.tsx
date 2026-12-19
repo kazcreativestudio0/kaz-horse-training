@@ -60,11 +60,14 @@ export const Hero: React.FC = () => {
       </div>
 
       {/* Differentiation Message - Top Left */}
-      <div className="absolute top-28 md:top-24 left-4 md:left-8 z-20 animate-fade-in-up">
+      <div className="absolute top-28 md:top-24 left-4 right-4 md:left-8 md:right-auto z-20 animate-fade-in-up">
         <p className="text-white font-bold text-xl md:text-2xl tracking-wide drop-shadow-[0_2px_8px_rgba(0,0,0,0.5)]">
-          <span className="text-secondary">東海三県の</span>
+          <span className="text-secondary">明野高原で、</span>
           <br className="md:hidden" />
-          <span className="text-white font-extrabold md:ml-2">ウエスタン乗馬クラブ</span>
+          <span className="text-white font-extrabold">馬と心を通わせる乗馬体験</span>
+        </p>
+        <p className="mt-2 text-sm md:text-base font-semibold leading-relaxed text-white drop-shadow-[0_2px_6px_rgba(0,0,0,0.85)]">
+          <span className="inline-block">初めての方も、</span><span className="inline-block">マンツーマンの指導で</span><span className="inline-block">安心して乗馬を楽しめます。</span>
         </p>
       </div>
 
